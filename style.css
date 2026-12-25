@@ -42,7 +42,6 @@ section.first{border-top:0;padding-top:0}
 figcaption .t{display:block;color:var(--bone);font:600 1.0625rem/1.35 var(--head);text-decoration:none;margin-bottom:.2rem}
 figcaption .t:hover{color:var(--ember);text-decoration:underline}
 figcaption a:not(.t){color:inherit}
-dl.packs{margin-top:3.5rem}
 .row{display:grid;grid-template-columns:1fr 19rem;gap:clamp(2rem,8vw,7rem);align-items:center;max-width:58rem;margin-inline:auto}
 .row+.row{margin-top:clamp(3.5rem,8vw,6rem)}
 .row.flip{grid-template-columns:19rem 1fr}
