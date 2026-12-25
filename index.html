@@ -18,13 +18,14 @@
 <body>
 <header class="wrap top">
 <a class="brand" href="./"><img src="img/icon.png" alt="" width="192" height="192">Viewsmith</a>
-<nav><a href="#contact">Contact</a><a href="privacy/">Privacy</a></nav>
+<nav><a class="wide" href="#photos">Photos</a><a class="wide" href="#questions">Questions</a><a href="#contact">Contact</a><a href="privacy/">Privacy</a></nav>
 </header>
 <main class="wrap">
 <div class="hero">
 <div>
 <h1>Your home screen, looking out at the universe.</h1>
-<p>Viewsmith is an Android live wallpaper. It shows a fresh photo through the day from NASA, ESA and Wikimedia Commons, and every photo comes with its credit.</p>
+<p>Viewsmith is an Android live wallpaper. Every hour, or as often as you like, it changes to another photo: a nebula from the Hubble telescope, a plankton bloom seen from orbit, or a mountain at dawn from Wikimedia Commons.</p>
+<p>Every one of them is free to use, and every one comes with the name of whoever made it.</p>
 <p class="status">Viewsmith is still being tested. It isn't available to download yet.</p>
 </div>
 <figure>
@@ -32,32 +33,126 @@
 <figcaption>Horsehead Nebula. NASA, ESA, and the Hubble Heritage Team (AURA/STScI), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
 </figure>
 </div>
-<section>
-<h2>What it does</h2>
-<dl>
-<div><dt>Fresh photos</dt><dd>Featured photos from Wikimedia Commons on the topics you choose, starting with nature landscapes. Only upright photos, so they suit a phone.</dd></div>
-<div><dt>Wallpaper Packs</dt><dd>Hand-picked collections from the Hubble and Webb telescopes and from NASA. Download one and it works offline.</dd></div>
-<div><dt>Your own photos</dt><dd>Choose a folder to mix in, or show only yours. They never leave your phone.</dd></div>
-<div><dt>History and favourites</dt><dd>Go back to a photo you missed, pin it for a few days, save it, or share it with its credit.</dd></div>
-<div><dt>More than a wallpaper</dt><dd>It's also a screen saver and a source for the Muzei app.</dd></div>
-<div><dt>Free, and private</dt><dd>No ads, no accounts, no analytics. The Google Play edition will offer optional tips, which unlock nothing.</dd></div>
-</dl>
-</section>
-<section>
-<h2>Every photo keeps its credit</h2>
-<div class="pair">
-<figure><div class="phone"><img src="img/lagoon-nebula.webp" width="720" height="1606" loading="lazy" alt="The Lagoon Nebula open in a Wallpaper Pack"></div><figcaption>Lagoon Nebula. NASA, ESA, STScI, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption></figure>
-<figure><div class="phone"><img src="img/baltic-sea.webp" width="720" height="1606" loading="lazy" alt="A green plankton bloom in the Baltic Sea open in a Wallpaper Pack"></div><figcaption>Bloom in the Baltic Sea. NASA Earth Observatory, using Landsat data from the U.S. Geological Survey. Public domain.</figcaption></figure>
+</main>
+<div class="strip" aria-hidden="true"><img src="img/high-tatras.webp" width="640" height="960" alt=""><img src="img/webb-horsehead.webp" width="640" height="960" alt=""><img src="img/yellowstone.webp" width="640" height="960" alt=""><img src="img/eagle-spire.webp" width="640" height="960" alt=""><img src="img/turquoise-lake.webp" width="640" height="960" alt=""><img src="img/shetland-bloom.webp" width="640" height="960" alt=""><img src="img/bryce-canyon.webp" width="640" height="960" alt=""></div>
+<main class="wrap">
+<section class="first">
+<h2>Why it exists</h2>
+<div class="prose">
+<p>Some of the best photos ever taken are free for anyone to use. NASA and ESA publish theirs. Photographers all over the world give theirs to Wikimedia Commons, where volunteers vote on the finest and mark them as featured pictures.</p>
+<p>Most people never come across them. Viewsmith puts them where you look dozens of times a day, and makes sure the photographer's name isn't lost on the way.</p>
 </div>
 </section>
+
+<section id="photos">
+<h2>From space</h2>
+<div class="prose">
+<p>Wallpaper Packs are collections picked by hand. You download the ones you like, and from then on they work without a connection and mix into the rotation with everything else.</p>
+</div>
+<div class="grid"><figure><img src="img/eagle-spire.webp" width="640" height="960" loading="lazy" alt="A tall dark pillar of gas against pink and blue clouds of stars"><figcaption><a class="t" href="https://esahubble.org/images/heic2507a/">A spire in the Eagle Nebula</a>ESA/Hubble &amp; NASA, K. Noll, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption></figure><figure><img src="img/ngc-6072.webp" width="640" height="960" loading="lazy" alt="A ragged orange and blue cloud thrown off by a dying star"><figcaption><a class="t" href="https://esawebb.org/images/weic2514a/">NGC 6072, a dying star</a>NASA, ESA, CSA, STScI, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption></figure><figure><img src="img/webb-horsehead.webp" width="640" height="960" loading="lazy" alt="A bright star with long spikes above a pale blue curve of gas"><figcaption><a class="t" href="https://esawebb.org/images/weic2411a/">Top of the Horsehead Nebula</a>ESA/Webb, NASA, CSA, K. Misselt (University of Arizona) and A. Abergel (IAS/University Paris-Saclay, CNRS), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption></figure><figure><img src="img/herbig-haro.webp" width="640" height="960" loading="lazy" alt="A cone of glowing orange gas shot out by a young star"><figcaption><a class="t" href="https://esawebb.org/images/weic2506a/">Herbig-Haro 49/50</a>NASA, ESA, CSA, STScI, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption></figure><figure><img src="img/butterfly.webp" width="640" height="960" loading="lazy" alt="Two wings of glowing gas spreading from a dying star"><figcaption><a class="t" href="https://esahubble.org/images/heic0910h/">The Butterfly Nebula</a>NASA, ESA and the Hubble SM4 ERO Team, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption></figure><figure><img src="img/shetland-bloom.webp" width="640" height="960" loading="lazy" alt="Bright green swirls of plankton in dark blue sea, seen from orbit"><figcaption><a class="t" href="https://science.nasa.gov/image-detail/amf-e211e680-cf08-443c-b9bd-a99ddaf4ac66/">Plankton off the Shetland Islands</a>NASA Earth Observatory, using Landsat data from the U.S. Geological Survey, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/">Public domain (US Government)</a></figcaption></figure></div>
+<dl class="packs">
+<div><dt>Hubble: Best Of</dt><dd>Galaxies, nebulae and star clusters from the Hubble Space Telescope.</dd></div>
+<div><dt>Webb Highlights</dt><dd>What the James Webb Space Telescope sees in infrared: newborn stars, dying ones, and galaxies behind galaxies.</dd></div>
+<div><dt>NASA Cosmic</dt><dd>Space from several of NASA's telescopes, many of them in shapes made for phones.</dd></div>
+<div><dt>Earth as Art</dt><dd>Our own planet from the Landsat satellites: ocean blooms, deserts, volcanoes and craters.</dd></div>
+<div><dt>Hubble's anniversary</dt><dd>A seasonal pack that appears around the telescope's birthday in April.</dd></div>
+</dl>
+</section>
+
+<section>
+<h2>From Earth</h2>
+<div class="prose">
+<p>The rest come from the featured pictures on Wikimedia Commons, and there are thousands. Viewsmith starts with nature landscapes. You can add other topics, such as astronomy, places and natural phenomena, or turn them all off and keep only packs and your own photos.</p>
+<p>These are examples of the kind of photo you'll find on Commons:</p>
+</div>
+<div class="grid four"><figure><img src="img/yellowstone.webp" width="640" height="960" loading="lazy" alt="A rainbow in the spray below a steep yellow canyon"><figcaption><a class="t" href="https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park,_United_States_(Unsplash_RkmyeYA6xuE).jpg">Yellowstone&#x27;s canyon</a>Kimson Doan, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></figcaption></figure><figure><img src="img/delicate-arch.webp" width="640" height="960" loading="lazy" alt="A red sandstone arch with the sun behind its edge"><figcaption><a class="t" href="https://commons.wikimedia.org/wiki/File:Arches_National_Park,_United_States.jpg">Delicate Arch, Utah</a>Ashley Knedler, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></figcaption></figure><figure><img src="img/bryce-canyon.webp" width="640" height="960" loading="lazy" alt="Orange rock pillars and a lone pine above fresh snow"><figcaption><a class="t" href="https://commons.wikimedia.org/wiki/File:Bryce_Canyon_(Unsplash).jpg">Bryce Canyon in snow</a>Ari Rose, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></figcaption></figure><figure><img src="img/turquoise-lake.webp" width="640" height="960" loading="lazy" alt="Turquoise water with small waves, snowy mountains and pink clouds"><figcaption><a class="t" href="https://commons.wikimedia.org/wiki/File:The_Wind_off_the_mountain_(Unsplash).jpg">Pink clouds over a turquoise lake</a>Ezra Jeffrey, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></figcaption></figure><figure><img src="img/high-tatras.webp" width="640" height="960" loading="lazy" alt="A peak lit red at dawn above a mountain hut"><figcaption><a class="t" href="https://commons.wikimedia.org/wiki/File:House_in_the_mountain_(Unsplash).jpg">Dawn in the High Tatras</a>Štefan Štefančík, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></figcaption></figure><figure><img src="img/sher-dor.webp" width="640" height="960" loading="lazy" alt="A ribbed turquoise dome beside a patterned minaret"><figcaption><a class="t" href="https://commons.wikimedia.org/wiki/File:Sher-Dor_Madrasa_03.jpg">Sher-Dor, Samarkand</a>Bgag, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></figcaption></figure><figure><img src="img/squirrel.webp" width="640" height="960" loading="lazy" alt="A red squirrel eating on a branch"><figcaption><a class="t" href="https://commons.wikimedia.org/wiki/File:Zakopane,_Poland_(Unsplash).jpg">Red squirrel, Zakopane</a>Radoslaw Prekurat, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></figcaption></figure><figure><img src="img/viper.webp" width="640" height="960" loading="lazy" alt="A green snake coiled on a leaf"><figcaption><a class="t" href="https://commons.wikimedia.org/wiki/File:A_green_snake_coiling_a_leaf_(Unsplash).jpg">Pit viper, Costa Rica</a>Alfonso Castro, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></figcaption></figure></div>
+<div class="prose after">
+<p>Viewsmith is choosy about what it shows. It uses only upright photos, so nothing is squeezed onto a phone screen. It skips photos of people, checking both the photo's categories and, on your phone, for large faces. No automatic check is perfect, so you can delete any photo you don't want to see again.</p>
+</div>
+</section>
+
+<section>
+<div class="row">
+<div>
+<h2>Set it once, or fiddle all day</h2>
+<p>Tap <em>Set up</em>, choose the live wallpaper, and you're done. If you'd rather tinker, everything is one tap from the first screen.</p>
+<ul>
+<li><strong>Timing.</strong> Change the photo on a schedule, whenever you unlock the phone, or both.</li>
+<li><strong>Fit.</strong> Fill the screen, show the whole photo on a blurred background, or let Viewsmith decide.</li>
+<li><strong>Look.</strong> Turn down the brightness or colour, add blur, and choose whether the photo moves slightly as you swipe.</li>
+<li><strong>Colour.</strong> On Android 12 and later, the app can take its colours from your wallpaper.</li>
+</ul>
+</div>
+<figure class="shot"><div class="phone"><img src="img/hub.webp" width="720" height="1606" loading="lazy" alt="Viewsmith&#x27;s first screen, with rows for Now showing, Sources, Packs, Display and effects, Gestures and Downloads"></div></figure>
+</div>
+<div class="row flip">
+<div>
+<h2>Gestures that stay out of the way</h2>
+<p>You never have to open the app to use it. These work on an empty part of the home screen:</p>
+<ul>
+<li><strong>Tap with three fingers</strong> for the next photo.</li>
+<li><strong>Tap three times</strong> to open your history.</li>
+</ul>
+<p>Some home screen apps keep taps to themselves. For those there are Quick Settings tiles, and shortcuts when you hold the app's icon.</p>
+</div>
+<figure class="shot"><div class="phone"><img src="img/history.webp" width="720" height="1198" loading="lazy" alt="History showing the Horsehead Nebula as photo 1 of 6"></div><figcaption>Horsehead Nebula. NASA, ESA, and the Hubble Heritage Team (AURA/STScI), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption></figure>
+</div>
+<div class="row">
+<div>
+<h2>Nothing slips past</h2>
+<p>You glance at your phone, see something wonderful, and it's gone. In History you can swipe back through what was on your screen.</p>
+<ul>
+<li><strong>Pin</strong> a photo to keep it up for a few days.</li>
+<li><strong>Favourite</strong> it, and it comes back more often and is never cleared away.</li>
+<li><strong>Save</strong> it to your pictures, at its original size if you want.</li>
+<li><strong>Share</strong> it, with the credit already filled in.</li>
+</ul>
+</div>
+<figure class="shot"><div class="phone"><img src="img/lagoon-nebula.webp" width="720" height="1606" loading="lazy" alt="The Lagoon Nebula open in a pack, with its credit and a Set as wallpaper button"></div><figcaption>Lagoon Nebula. NASA, ESA, STScI, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption></figure>
+</div>
+<div class="row flip">
+<div>
+<h2>Packs, and your own photos</h2>
+<p>Open a pack and look through it full screen before you commit. If one photo stands out, set it as your wallpaper straight away and the rotation carries on from there.</p>
+<p>You can also choose a folder of your own photos and mix them in, or show nothing else. They're read on your phone and never uploaded.</p>
+<p>Viewsmith is more than a wallpaper, too. The same photos can be your screen saver while the phone charges, or feed the Muzei wallpaper app if you use it.</p>
+</div>
+<figure class="shot"><div class="phone"><img src="img/packs.webp" width="720" height="1606" loading="lazy" alt="The Packs screen, with Earth as Art and Hubble: Best Of downloaded"></div></figure>
+</div>
+</section>
+
+<section>
+<h2>What it doesn't do</h2>
+<div class="cols">
+<div><h3>It doesn't watch you</h3><p>There are no accounts, no ads, no analytics and no crash reports. Nothing about you is sent to the developer. The <a href="privacy/">privacy policy</a> lists every server the app talks to.</p></div>
+<div><h3>It doesn't eat your data plan</h3><p>By default it fetches at most 30 new photos a day by itself, a few at a time. In a 24-hour test it downloaded about 35 MB. You can lower the limit or allow Wi-Fi only.</p></div>
+<div><h3>It doesn't run down the battery</h3><p>Switch on <em>Go easy on the battery</em> and it downloads only while charging or above 50%. Downloaded photos keep changing without a connection.</p></div>
+<div><h3>It doesn't lock anything</h3><p>Everything is free. The Google Play edition will offer optional tips, and they unlock nothing.</p></div>
+</div>
+</section>
+
+<section id="questions">
+<h2>Questions</h2>
+<div class="faq">
+<details><summary>When can I get it?</summary><p>Once testing is finished. The plan is a Google Play edition, and a direct download with no Google code in it. This page will link to both.</p></details>
+<details><summary>Which phones does it work on?</summary><p>Android 8 or later. It doesn't need Google Play services. It also runs on tablets, but it's designed for upright screens, so on a wide one photos appear with blurred sides.</p></details>
+<details><summary>Can I use these photos myself?</summary><p>Usually yes. Viewsmith uses only photos that are in the public domain or under a Creative Commons licence that allows reuse. Most ask you to name the author. Open a photo's details to see its author, licence and original page.</p></details>
+<details><summary>Where do I see who took the photo?</summary><p>The wallpaper itself has no text on it. Tap three times on the home screen, or open the app, and the title, author and licence are there. The screen saver shows the credit all the time, and saved photos carry it inside the file.</p></details>
+<details><summary>Why did it stop downloading for a while?</summary><p>If Wikimedia is busy and asks the app to wait, it waits. It tells you when it will carry on, does so by itself, and keeps showing the photos it already has.</p></details>
+</div>
+</section>
+
 <section id="contact">
 <h2>Contact</h2>
+<div class="prose">
 <p>Questions, problems, or a concern about one of your photos: <a href="mailto:viewsmithgplay@gmail.com">viewsmithgplay@gmail.com</a>.</p>
 <p>If you run a site Viewsmith downloads from and its traffic is a problem, write to the same address. The app names itself <code>Viewsmith</code> and links to this page in its requests.</p>
+</div>
 </section>
 </main>
 <footer><div class="wrap">
-<p>Viewsmith is not affiliated with or endorsed by NASA, ESA or the Wikimedia Foundation.</p>
+<p>Photos on this page are cropped and resized. The Horsehead Nebula also appears in the screenshots of the first screen, History and the Packs screen. The green pack cover there is by NASA Earth Observatory, using Landsat data from the U.S. Geological Survey.</p>
+<p>Viewsmith is not affiliated with or endorsed by NASA, ESA, the Wikimedia Foundation or any photographer named here.</p>
 <p><a href="privacy/">Privacy policy</a></p>
 </div></footer>
 </body>
