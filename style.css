@@ -71,5 +71,12 @@ footer p{max-width:46rem}
 .doc li{margin-bottom:.5rem}
 .doc li::marker{color:var(--ember)}
 .doc code{font-size:.9em;overflow-wrap:anywhere;color:var(--bone)}
-@media (max-width:46rem){.wide{display:none}.hero{grid-template-columns:1fr}.hero figure{max-width:17rem;justify-self:start}dl div{grid-template-columns:1fr}.grid,.grid.four{grid-template-columns:1fr 1fr;gap:1.5rem .9rem}.row,.row.flip{grid-template-columns:1fr;gap:1.75rem}.row.flip>div{order:0}.shot{max-width:15rem}.cols{grid-template-columns:1fr}.top nav{gap:1rem;flex-wrap:wrap;justify-content:flex-end;font-size:.9375rem}}
+.row.plain{grid-template-columns:1fr}
+.row.plain>div{max-width:40rem}
+.intro{padding:clamp(1.5rem,4vw,3rem) 0 clamp(3rem,7vw,5rem)}
+.intro h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:1.25rem}
+.manual section{scroll-margin-top:1rem}
+.toc{columns:2;column-gap:2rem;padding-left:1.6rem;margin:1.75rem 0 0}
+.row .toc li{break-inside:avoid;margin-bottom:.7rem}
+@media (max-width:46rem){.wide{display:none}.hero{grid-template-columns:1fr}.hero figure{max-width:17rem;justify-self:start}dl div{grid-template-columns:1fr}.grid,.grid.four{grid-template-columns:1fr 1fr;gap:1.5rem .9rem}.row,.row.flip{grid-template-columns:1fr;gap:1.75rem}.row.flip>div{order:0}.shot{max-width:15rem}.cols{grid-template-columns:1fr}.toc{columns:1}.top nav{gap:1rem;flex-wrap:wrap;justify-content:flex-end;font-size:.9375rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
