@@ -80,3 +80,27 @@ footer p{max-width:46rem}
 .row .toc li{break-inside:avoid;margin-bottom:.7rem}
 @media (max-width:46rem){.wide{display:none}.hero{grid-template-columns:1fr}.hero figure{max-width:17rem;justify-self:start}dl div{grid-template-columns:1fr}.grid,.grid.four{grid-template-columns:1fr 1fr;gap:1.5rem .9rem}.row,.row.flip{grid-template-columns:1fr;gap:1.75rem}.row.flip>div{order:0}.shot{max-width:15rem}.cols{grid-template-columns:1fr}.toc{columns:1}.top nav{gap:1rem;flex-wrap:wrap;justify-content:flex-end;font-size:.9375rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* The front page */
+.cover{position:relative;height:min(82vh,52rem);min-height:30rem;overflow:hidden}
+.cover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,16,.62),rgba(14,14,16,0) 38%,rgba(14,14,16,0) 55%,rgba(14,14,16,.8))}
+.cover .wrap{position:relative;z-index:1}
+.cover .say{position:absolute;z-index:1;left:0;right:0;bottom:clamp(1.75rem,5vw,3.5rem)}
+.cover h1{font-size:clamp(1.9rem,4.4vw,3rem)}
+.cover p{margin:.7rem 0 0;font-size:1.125rem;max-width:32rem}
+.wide-wrap{width:min(76rem,100% - 2.5rem);margin-inline:auto}
+.credit{color:var(--soft);font-size:.875rem;margin:.9rem 0 0}
+.quiet section{border-top:0;padding:clamp(3rem,7vw,5.5rem) 0 0}
+.quiet section h2{font-size:1.5rem;margin-bottom:1.25rem}
+.grid.wall{grid-template-columns:repeat(3,1fr);margin-top:0;gap:2rem 1.25rem}
+.grid.wall .t{font-size:1rem}
+.screens{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem clamp(1.5rem,5vw,4.5rem);max-width:62rem;margin-inline:auto}
+.screens figcaption{text-align:center;font-size:1rem}
+.after-screens{max-width:62rem;margin:2.5rem auto 0;color:var(--soft);text-align:center}
+.quiet footer{margin-top:clamp(3rem,7vw,5.5rem)}
+@media (max-width:46rem){.grid.wall,.screens{grid-template-columns:1fr 1fr;gap:1.5rem .9rem}.screens .phone{border-radius:1.25rem}.screens figcaption{font-size:.9375rem}}
+.quiet main>section:first-child{padding-top:clamp(3rem,7vw,5.5rem)}
+.lead{color:#d6d1c8;font-size:1.125rem;margin:0 0 1.75rem;max-width:44rem}
+.lead.below{margin:2rem 0 0}
+.cover .say p+p{margin-top:.6rem}
